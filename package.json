@@ -21,7 +21,7 @@
     "dependencies": {
         "@types/chrome": "^0.2.9",
         "@types/jquery": "^4.0.1",
-        "@types/node": "^26.6.11",
+        "@types/node": "^26.6.12",
         "@types/nw.js": "^0.115.0",
         "@types/ws": "^8.18.2",
         "cc-krypek-lib": "github:krypciak/cc-krypek-lib",
@@ -32,7 +32,7 @@
         "nax-ccuilib": "github:krypciak/nax-ccuilib",
         "spdy": "^4.0.2",
         "ultimate-crosscode-typedefs": "github:krypciak/ultimate-crosscode-typedefs",
-        "ws": "^8.23.0"
+        "ws": "^8.23.3"
     },
     "devDependencies": {
         "@types/bun": "^1.4.5",
@@ -40,8 +40,8 @@
         "cc-instanceinator": "github:krypciak/cc-instanceinator",
         "crosscode-web": "github:krypciak/crosscode-web",
         "esbuild": "^0.28.2",
-        "fflate": "^0.8.3",
-        "node": "^26.13.1",
+        "fflate": "^0.8.4",
+        "node": "^26.15.0",
         "ts-binarifier": "github:krypciak/ts-binarifier",
         "typescript": "^6.0.3"
     }
